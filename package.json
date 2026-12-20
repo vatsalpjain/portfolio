@@ -19,18 +19,18 @@
     "verify": "npm run check && npm run format:check && npm run build && npm run check:links"
   },
   "dependencies": {
-    "@astrojs/mdx": "^8.1.6",
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.6",
-    "@fontsource/eb-garamond": "^5.3.0",
+    "@astrojs/mdx": "^8.2.0",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
+    "@fontsource/eb-garamond": "^5.3.1",
     "astro": "^7.4.13",
     "yaml": "^2.9.1"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.3",
     "prettier-plugin-astro": "^1.1.2",
     "typescript": "^6.0.3",
-    "wrangler": "^4.166.0"
+    "wrangler": "^4.175.0"
   }
 }
