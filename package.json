@@ -32,5 +32,13 @@
     "prettier-plugin-astro": "^1.1.2",
     "typescript": "^6.0.3",
     "wrangler": "^4.166.0"
+  },
+  "overrides": {
+    "astro": {
+      "svgo": {
+        "css-select": "7.0.0",
+        "css-what": "8.1.0"
+      }
+    }
   }
 }
